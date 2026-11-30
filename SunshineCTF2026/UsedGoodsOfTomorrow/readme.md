@@ -29,7 +29,7 @@ Attempting to query these fields returns this error:
 
 ![Field 'promoCodes' argument 'vendorKey' of type 'String!' is required, but it was not provided.](Images/UGoTFailedQuery.png)
 
-Given this, suspicion arises that vendorKey is a field of the VendorDiagnostics type I discovered earler, and checking this confirms it to be true:
+Given this, suspicion arises that vendorKey is a field of the VendorDiagnostics type I discovered earlier, and checking this confirms it to be true:
 
 ![The VendorDiagnostics type has the fields:](Images/UGoTVendorFields.png)
 
