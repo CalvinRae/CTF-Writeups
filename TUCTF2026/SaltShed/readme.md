@@ -39,7 +39,7 @@ The most interesting thing here is finding our target function, open_gate:
 ![](Images/SaltShedOpenGate.png)
 
 This reads the flag from an environment variable and prints it out, or, if the environment variable is not set, it prints (ask an admin).  
-There was nothing of note here that I hadn't already discovered.
+There was nothing else of note here that I hadn't already discovered.
 
 ## Exploitation
 
